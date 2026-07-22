@@ -1,0 +1,6 @@
+{
+  "name": "SentinelAI – Digital Public Safety Intelligence Platform",
+  "description": "Enterprise AI-powered public safety intelligence platform for Citizens, Police, Banks, Telecoms, and MHA to detect cyber fraud, digital arrest scams, and counterfeit currency.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
